@@ -1,0 +1,20 @@
+A. masuk ke virtual 
+ 1. python3 -m venv venv
+ 2. source venv/bin/activate
+ 3. install 
+   
+    - chmod +x install.sh
+    - ./install.sh
+    
+ 4.  install requirement
+ 
+    - pip install -r requirements.txt
+
+
+
+B. jalankan server ke local : uvicorn main:app --reload
+    1. jika tidak berhasil :
+        - lsof -i :8000
+        - kill -9 12345
+
+
